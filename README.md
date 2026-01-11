@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hey there, I'm Sarthak! 👋
 
-<!--
-**Sarthakaroonie/Sarthakaroonie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Python-First Developer** and aspiring **Data Scientist & AI Enthusiast**.
 
-Here are some ideas to get you started:
+My goal is to master the full stack of intelligent software—using **Python** to build data-driven applications and **C** to understand the deep logic that powers them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-  **Currently working on:** Building efficient **Python automation scripts** and mastering Open Source workflows.
+-  **Currently learning:** Backend Development, Data Engineering, and the roadmap to AI & ML.
+-  **Looking to collaborate on:** Python scripting, CLI (Command Line) tools, and beginner-friendly open source projects.
+-  **Ask me about:** Python scripting, the low-level logic of C, and my roadmap to AI.
+
+---
+
+###  My Tech Stack
+**Primary:** `Python`  `Git`  `VS Code` <br>
+**Core Logic:** `C` <br>
+**Basics:** `HTML`
+
+---
